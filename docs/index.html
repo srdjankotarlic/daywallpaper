@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DayWallpaper: Dynamic Wallpaper Maker for Mac. Turn One Photo into Day and Night</title>
+<meta name="description" content="Turn one photo into a Mac wallpaper that follows the sun: sunrise, day, sunset and a dark night with stars. Up to 6K. macOS 14 or later. $5 once, no subscription.">
+<link rel="canonical" href="https://srdjankotarlic.github.io/daywallpaper/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DayWallpaper. One photo, a whole day of light">
+<meta property="og:description" content="A Mac app that turns one photo into a wallpaper that follows the sun. $5 once.">
+<meta property="og:url" content="https://srdjankotarlic.github.io/daywallpaper/">
+<meta property="og:image" content="https://srdjankotarlic.github.io/daywallpaper/img/cover.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"DayWallpaper","applicationCategory":"DesignApplication","operatingSystem":"macOS 14 or later","softwareVersion":"1.10.0","description":"Mac app that turns one photo into a wallpaper that follows the sun, from sunrise to a night with stars.","image":"https://srdjankotarlic.github.io/daywallpaper/img/cover.jpg","url":"https://srdjankotarlic.github.io/daywallpaper/","author":{"@type":"Person","name":"Srdjan Kotarlic","url":"https://srdjankotarlic.github.io/"},"offers":[{"@type":"Offer","price":"5.00","priceCurrency":"USD","url":"https://kotagimna.gumroad.com/l/daywallpaper"},{"@type":"Offer","price":"5.00","priceCurrency":"USD","url":"https://srdjankotarlic.itch.io/daywallpaper"}]},
+{"@type":"VideoObject","name":"DayWallpaper: one photo, a whole day of light","description":"A silent film of the app: one photo from noon to midnight and back to morning.","thumbnailUrl":"https://srdjankotarlic.github.io/daywallpaper/img/poster.jpg","contentUrl":"https://srdjankotarlic.github.io/daywallpaper/daywallpaper.mp4","uploadDate":"2026-12-31T12:00:00+01:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><img src="img/icon.png" alt="" width="36" height="36"><a href="./">DayWallpaper</a>
+<nav aria-label="Page"><a href="#video">Video</a><a href="#how">How it works</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="#buy">Buy</a></nav></header>
+<main id="main">
+<div class="wrap hero">
+<h1>One photo.<br>A whole day of light.</h1>
+<p class="lead">DayWallpaper is a Mac app that turns a photo you love into a wallpaper that follows the sun. The morning glows, the evening burns, and the night is dark, with stars in the sky.</p>
+<div class="buy"><a class="btn primary" href="https://kotagimna.gumroad.com/l/daywallpaper">Buy on Gumroad · $5 once</a><a class="btn" href="https://srdjankotarlic.itch.io/daywallpaper">Buy on itch.io · $5 once</a></div>
+<p class="small">macOS 14 or later, Apple silicon and Intel. Works without the internet. <a href="#video">Watch the video</a></p>
+</div>
+
+<div class="day" id="day">
+<div class="pic"><img id="under" src="img/d1120.webp" width="1600" height="1000" alt="A mountain lake with a wooden boathouse. The light on the photo changes with the time of day." fetchpriority="high"><img id="over" src="img/d1120.webp" width="1600" height="1000" alt="" style="opacity:0"></div>
+<div class="bar"><output id="clock" for="time">18:40</output><label for="time">Drag through the day<input id="time" type="range" min="0" max="1439" step="1" value="1120" aria-valuetext="18:40"></label></div>
+</div>
+<p class="wrap small" style="padding-top:14px">One photo, a day in late September. DayWallpaper made every picture in it.</p>
+
+<section class="wrap" id="looks">
+<div class="head"><h2>The sky and the land get their own light</h2><p>DayWallpaper finds the sky in your photo, also between branches and roofs. At sunset the colour rises from the horizon. At night the land goes dark, the clouds thin out and stars come up behind the mountain.</p></div>
+<div class="three">
+<figure><img src="img/k-day.webp" width="1200" height="750" loading="lazy" alt="Kirkjufell in Iceland by day, the original photo"><figcaption>The photo</figcaption></figure>
+<figure><img src="img/n-moon.webp" width="1200" height="750" loading="lazy" alt="The same photo at midnight in moonlight"><figcaption>Moonlight <span>at midnight</span></figcaption></figure>
+<figure><img src="img/n-stars.webp" width="1200" height="750" loading="lazy" alt="The same photo at midnight under a sky full of stars"><figcaption>Stars <span>at midnight</span></figcaption></figure>
+</div>
+<div class="three">
+<figure><img src="img/s-gold.webp" width="1200" height="750" loading="lazy" alt="Mountain lake in a golden sunset"><figcaption>Golden sunset</figcaption></figure>
+<figure><img src="img/s-fire.webp" width="1200" height="750" loading="lazy" alt="Mountain lake in a red, fiery sunset"><figcaption>Fiery sunset</figcaption></figure>
+<figure><img src="img/s-pastel.webp" width="1200" height="750" loading="lazy" alt="Mountain lake in a soft pastel sunset"><figcaption>Pastel sunset</figcaption></figure>
+</div>
+</section>
+
+<section class="wrap" id="video">
+<div class="head"><h2>See it in 46 seconds</h2><p>The film has captions and no sound.</p></div>
+<video controls playsinline preload="none" poster="img/poster.jpg" width="1920" height="1080"><source src="daywallpaper.mp4" type="video/mp4"></video>
+</section>
+
+<section class="wrap" id="how">
+<div class="head"><h2>Three steps, a few clicks</h2><p>The first time, the app shows your Mac and its monitor and asks if that is right. After that you only choose photos.</p></div>
+<div class="step"><div><h3>Choose a photo, a place and a date</h3><p>Pick your town from more than 600 places. Sunrise and sunset move with the season, as they do outside your window.</p></div><img src="img/app-light.webp" width="2592" height="1688" loading="lazy" alt="DayWallpaper, step Light: place, date and four times of day next to the photo at sunset"></div>
+<div class="step"><div><h3>Change the look, if you want</h3><p>Three nights, three sunsets, rain, snow, mist, moving water. All of it waits behind one button, so the main screen stays simple.</p></div><img src="img/app-more.webp" width="2592" height="1688" loading="lazy" alt="More settings: weather, night, sunrise and sunset, strength of the light and movement"></div>
+<div class="step"><div><h3>Start it on your desktop</h3><p>One click and the light on your desktop follows the clock. Or save a file and use it without the app.</p></div><img src="img/app-use.webp" width="2592" height="1688" loading="lazy" alt="Step Wallpaper: Start on my desktop, or save a Mac wallpaper, video or picture"></div>
+</section>
+
+<section class="wrap" id="get">
+<div class="head"><h2>What you can make</h2></div>
+<div class="grid">
+<div><h3>Live desktop</h3><p>The light moves smoothly with the real time while DayWallpaper is open. Your own wallpaper comes back when you stop it.</p></div>
+<div><h3>Mac wallpaper file</h3><p>192 pictures of one day in a single HEIC file. macOS changes them by itself, without DayWallpaper.</p></div>
+<div><h3>iPhone and iPad wallpapers</h3><p>Choose your model and the picture gets the right size. Save the moment you like most and send it with AirDrop.</p></div>
+<div><h3>Video</h3><p>The whole day in 48 seconds as an MP4 file, without sound.</p></div>
+<div><h3>Sizes up to 6K</h3><p>Choose your MacBook and your monitor by name, from Full HD to 6K. The app works from your full photo, up to 6K on the long side.</p></div>
+<div><h3>Several photos of one place</h3><p>Have the same view in the morning, at noon and at night? Put them on the clock, the sun, or light and dark mode.</p></div>
+</div>
+</section>
+
+<section class="wrap" id="photos">
+<div class="head"><h2>Which photos work best</h2></div>
+<ul class="plain">
+<li><strong>Landscapes, lakes, mountains and city views</strong> with a clear line between sky and land. These change the most.</li>
+<li><strong>A photo taken by day,</strong> as large as you have. A small photo stays soft on a big screen.</li>
+<li><strong>Portraits, pets and interiors</strong> work too. They get softer changes of light and no stars.</li>
+<li><strong>Thick haze and studio backdrops</strong> can be mistaken for sky. Choose Soft light for them.</li>
+<li>The app paints light on one photo. Clouds and shadows keep their place, they do not travel across the picture.</li>
+</ul>
+</section>
+
+<section class="wrap" id="install">
+<div class="head"><h2>Install</h2><p>You get a disk image. Open it and drag DayWallpaper onto Applications.</p></div>
+<ul class="plain">
+<li><strong>The first time you open it,</strong> macOS may say that it cannot check the app. I am an independent developer and this version is not notarized by Apple. Click Done, open System Settings → Privacy &amp; Security, scroll down and click Open Anyway. You do this once.</li>
+<li><strong>You need</strong> macOS 14 Sonoma or later. The app runs on Apple silicon and Intel. I tested it on an Apple silicon Mac; a real Intel Mac was not available.</li>
+<li><strong>Your photos stay on your Mac.</strong> The app has no account and makes no network connections.</li>
+</ul>
+</section>
+
+<section class="wrap" id="faq">
+<div class="head"><h2>Questions</h2></div>
+<details><summary>Is it a subscription?</summary><p>No. You pay $5 once.</p></details>
+<details><summary>Does the app have to stay open?</summary><p>For the live desktop, yes. For the wallpaper file, no. Save it, Control-click it in Finder and choose Set Desktop Picture.</p></details>
+<details><summary>Will it change my iPhone wallpaper by itself?</summary><p>No. iPhone and iPad do not let apps do that. You save a picture in the right size and set it in Settings. DayWallpaper itself runs on a Mac.</p></details>
+<details><summary>Is there a Windows version?</summary><p>No, DayWallpaper is for the Mac.</p></details>
+<details><summary>How big is the wallpaper file?</summary><p>It holds 192 pictures in high quality, so expect several hundred megabytes for a large photo. Saving it takes a few minutes and needs free space, up to 16 GB at 6K.</p></details>
+<details><summary>Does the app use artificial intelligence on my photo?</summary><p>No. The light is calculated on your Mac from the position of the sun and the colours of your photo. Your photo is not sent anywhere.</p></details>
+</section>
+
+<section class="wrap last" id="buy">
+<h2>Put a day on your desktop</h2>
+<p class="lead">DayWallpaper 1.10 for Mac. $5 once.</p>
+<div class="buy"><a class="btn primary" href="https://kotagimna.gumroad.com/l/daywallpaper">Buy on Gumroad · $5 once</a><a class="btn" href="https://srdjankotarlic.itch.io/daywallpaper">Buy on itch.io · $5 once</a></div>
+<p class="small">Both shops give you the download right after payment.</p>
+</section>
+</main>
+<footer class="wrap">
+<p>Made by <a href="https://srdjankotarlic.github.io/">Srdjan Kotarlic</a>, a live event director and developer. Problem or question? Reply to your receipt or open a <a href="https://github.com/srdjankotarlic/daywallpaper/issues">GitHub issue</a>.</p>
+<p>More from me: <a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">PPTBridge SK</a> for slides in OBS, <a href="https://srdjankotarlic.github.io/stream-deck-mega-pack/">Stream Deck Mega Pack</a>, <a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a>.</p>
+<p>Photos: mountain lake, <a href="https://unsplash.com/photos/zAjdgNXsMeg">Luca Bravo, Unsplash</a>. Kirkjufell, <a href="https://unsplash.com/photos/8yqk7jWIacs">Paul Morris, CC0</a>. Mac, iPhone, iPad and macOS are trademarks of Apple Inc. DayWallpaper is not connected with Apple.</p>
+</footer>
+<script>
+(()=>{
+const at=[0,330,350,368,385,402,425,460,540,780,990,1040,1070,1090,1105,1120,1135,1150,1168,1195,1240,1440];
+const name=i=>'img/d'+String(at[i]%1440).padStart(4,'0')+'.webp';
+const under=document.getElementById('under'),over=document.getElementById('over'),time=document.getElementById('time'),clock=document.getElementById('clock');
+const ready=new Map();
+const load=i=>{const n=name(i);if(!ready.has(n)){const p=new Image();p.src=n;ready.set(n,p.decode().then(()=>n))}return ready.get(n)};
+const put=(img,n)=>{if(!img.src.endsWith(n))img.src=n};
+let want=1120;
+function show(m){want=m;const t=String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(Math.floor(m)%60).padStart(2,'0');clock.value=t;time.setAttribute('aria-valuetext',t);
+ let i=0;while(i<at.length-2&&at[i+1]<=m)i++;
+ Promise.all([load(i),load(i+1)]).then(([a,b])=>{if(want!==m)return;put(under,a);put(over,b);over.style.opacity=(m-at[i])/(at[i+1]-at[i])})}
+let play=0,last=0;
+const stop=()=>{play=0};
+time.addEventListener('input',()=>{stop();show(+time.value)});
+['pointerdown','keydown'].forEach(e=>time.addEventListener(e,stop));
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Load the day once the page is quiet, then let it pass slowly until somebody takes over.
+addEventListener('load',()=>{Promise.all(at.map((_,i)=>load(i))).then(()=>{if(calm)return;play=1;
+ const speed=m=>(m>330&&m<470)||(m>1030&&m<1210)?26:110;
+ const go=t=>{if(!play)return;const d=Math.min(.05,(t-(last||t))/1000);last=t;let m=(+time.value+0)+0;frac+=speed(m)*d;if(frac>=1){m=(m+Math.floor(frac))%1440;frac%=1;time.value=m;show(m)}requestAnimationFrame(go)};let frac=0;requestAnimationFrame(go)})});
+})();
+</script>
+</body>
+</html>
